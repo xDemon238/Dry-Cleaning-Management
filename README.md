@@ -20,7 +20,7 @@
 ## Installation & Usage
 
 1. Клонируйте репозиторий с исходным кодом:
-   `git clone https://github.com/username/dry-cleaning-management.git`
+   `git clone https://github.com/xDemon238/Dry-Cleaning-Management-System.git`
 2. Перейдите в директорию проекта:
    `cd dry-cleaning-management`
 3. Запустите главный файл приложения:
@@ -28,7 +28,7 @@
 
 ## Project Structure
 
-`
+```text
 dry-cleaning-management/
 ├── main.py
 └── modules/
