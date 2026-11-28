@@ -1,41 +1,38 @@
-# Dry Cleaning Management System
+# Dry Cleaning Management
 
-Десктопное приложение для автоматизации работы химчистки, управления заказами, клиентами, услугами и персоналом.
+A desktop app for running a dry cleaner: clients, orders, services and staff in a local SQLite database, with reports and search.
 
 ## Features
 
-* Пользовательская авторизация и регистрация с хранением учетных записей.
-* Управление основными сущностями: клиенты, заказы, услуги, сотрудники и детализация заказов.
-* Автоматическая инициализация локальной базы данных SQLite со встроенными триггерами и каскадным связыванием.
-* Генерация динамических отчетов по заказам, услугам и нагрузке сотрудников.
-* Фильтрация и поиск данных в реальном времени по таблицам отчетов.
-* Графический интерфейс на Tkinter с анимацией кнопок при наведении.
+- Login and registration. Passwords are stored as salted PBKDF2-SHA256 hashes.
+- Tables for clients, orders, order details, services and employees: add, edit and delete records.
+- New orders with a choice of services and an automatic total price.
+- The database is created on the first run. SQLite triggers keep the report tables in sync with the main tables.
+- Reports on orders, services and employee workload, with live search and filtering.
+- Tkinter interface with hover animation on the menu buttons.
 
-## Tech Stack
+## Tech stack
 
-* Python 3.x
-* Tkinter (встроенная библиотека)
-* SQLite3 (встроенная библиотека)
+- Python 3.10+
+- Tkinter: interface
+- SQLite3: database
 
-## Installation & Usage
+Standard library only, no third-party dependencies.
 
-1. Клонируйте репозиторий с исходным кодом:
-   `git clone https://github.com/xDemon238/Dry-Cleaning-Management`
-2. Перейдите в директорию проекта:
-   `cd dry-cleaning-management`
-3. Запустите главный файл приложения:
-   `python main.py`
-
-## Project Structure
+## Project structure
 
 ```text
-dry-cleaning-management/
-├── main.py
+Dry-Cleaning-Management/
+├── main.py              Main menu
 └── modules/
-    ├── animation.py
-    ├── create_root.py
-    ├── database.py
-    ├── login.py
-    ├── read_table.py
-    └── search_table.py
-`
+    ├── animation.py     Button hover animation
+    ├── create_root.py   Window helpers
+    ├── database.py      Tables and triggers
+    ├── login.py         Login and registration
+    ├── read_table.py    Table view and editing, new orders
+    └── search_table.py  Reports with search
+```
+
+## How it was made
+
+I wrote it myself. AI only helped with small things.
